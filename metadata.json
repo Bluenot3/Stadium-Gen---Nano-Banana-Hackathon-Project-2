@@ -1,0 +1,5 @@
+{
+  "name": "Stadium Gen",
+  "description": "A parametric American football stadium generator with AI-powered visualization. Design your stadium's shape, seating, and roof, then generate stunning concept art and technical blueprints using Gemini. Note: This web app simulates on-device generation using cloud-based APIs.",
+  "requestFramePermissions": []
+}
